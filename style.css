@@ -1,0 +1,178 @@
+/* Configurações Gerais */
+:root {
+    --primary-green: #2ecc71;
+    --primary-red: #e74c3c;
+    --dark-blue: #2c3e50;
+    --light-gray: #f8f9fa;
+    --shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #eef2f3;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    margin: 0;
+    padding-top: 40px;
+}
+
+.container {
+    background: #ffffff;
+    width: 400px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+}
+
+/* Cabeçalho */
+header h1 {
+    color: var(--dark-blue);
+    margin: 0 0 20px;
+    text-align: center;
+    font-size: 24px;
+    letter-spacing: -1px;
+}
+
+/* Painel de Saldo */
+.balance-container {
+    background: var(--dark-blue);
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.balance-container h4 {
+    margin: 0;
+    text-transform: uppercase;
+    font-size: 12px;
+    opacity: 0.8;
+}
+
+.balance-container h2 {
+    margin: 5px 0 0;
+    font-size: 32px;
+}
+
+/* Formulário e Inputs */
+h3 {
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    color: #555;
+    font-size: 16px;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    font-size: 14px;
+    color: #666;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #edf2f7;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #3498db;
+}
+
+/* Botões */
+.button-group {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.button-group button {
+    flex: 1;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 14px;
+    transition: transform 0.1s, opacity 0.2s;
+}
+
+.btn-income { background-color: var(--primary-green); }
+.btn-expense { background-color: var(--primary-red); }
+
+.button-group button:active {
+    transform: scale(0.95);
+}
+
+/* Lista de Histórico */
+.list {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.list li {
+    background-color: #fff;
+    color: #333;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border-left: 5px solid #ccc;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.list li.plus { border-left-color: var(--primary-green); }
+.list li.minus { border-left-color: var(--primary-red); }
+
+/* Estilo para dívida paga */
+.paid {
+    opacity: 0.5;
+    text-decoration: line-through;
+    background-color: #f1f1f1 !important;
+}
+
+/* Botões dentro da lista */
+.status-btn {
+    background: #ebf5ff;
+    color: #007bff;
+    border: none;
+    padding: 5px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+.delete-btn {
+    background: #fff0f0;
+    color: var(--primary-red);
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.delete-btn:hover { background: var(--primary-red); color: white; }
